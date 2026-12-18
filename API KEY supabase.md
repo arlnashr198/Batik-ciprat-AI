@@ -25,8 +25,9 @@ sb\_secret\_fApocvaDY1xu78p-7utJyQ\_TZSDx2cx
 
 
 
+URL PROJEK
 
-
+https://mvbgqxvrnmazvrzrutkw.supabase.co
 
 
 
